@@ -1,5 +1,9 @@
 # smartphone-simulator
 A desktop app that simulates a smartphone, built in Python with a Tkinter interface.
+
+<img width="719" height="497" alt="Smartphone simulator main window" src="https://github.com/user-attachments/assets/b59b7382-a541-49df-89ad-3e15d289b884" />
+
+
 ## Features
 - Battery and storage levels that update after each action
 - A photos app and a digital book library
